@@ -1,0 +1,13 @@
+name: ShulkerRarity
+version: 1.0.0
+main: ru.shulkerrarity.ShulkerRarityPlugin
+api-version: '1.21'
+depend: [WorldGuard]
+commands:
+  shulkerrarity:
+    description: Управление ShulkerRarity
+    usage: /shulkerrarity <scan|reload>
+    permission: shulkerrarity.admin
+permissions:
+  shulkerrarity.admin:
+    default: op
