@@ -157,12 +157,7 @@ public final class ShulkerRarityPlugin extends JavaPlugin implements Listener, C
         ManagedShulker data = managed.get(k);
         if (data == null) return;
         if (data.readyAtMillis > System.currentTimeMillis()) {
-Bukkit.getScheduler().runTask(this, new Runnable() {
-    @Override
-    public void run() {
-        player.closeInventory();
-    }
-});
+            Bukkit.getScheduler().runTask(this, (Runnable) player::closeInventory);
             return;
         }
         oldGlow.putIfAbsent(player.getUniqueId(), player.isGlowing());
